@@ -8,9 +8,40 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   </head>
   <body class="bg-light text-dark min-vh-100">
+    <header id="top" class="bg-primary-subtle bg-gradient text-primary-emphasis shadow-sm">
+      <nav class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom border-primary-subtle" aria-label="Main navigation">
+        <a href="#top" class="text-primary text-decoration-none fw-bold fs-4 d-flex align-items-center gap-2">
+          <span class="badge bg-warning text-dark rounded-3" aria-hidden="true">H</span>
+          HERO ARCHIVE
+        </a>
+        <a href="#heroes" class="btn btn-outline-primary rounded-pill px-4">Meet the heroes &rarr;</a>
+      </nav>
+      <div class="container py-5">
+        <div class="row align-items-center g-4 py-lg-4">
+          <div class="col-lg-8">
+            <span class="badge rounded-pill text-bg-warning mb-3 px-3 py-2 text-uppercase">Extraordinary powers. Unforgettable stories.</span>
+            <h1 class="display-3 fw-bold lh-1 mb-4">Legends who inspire.<br><span class="text-primary">Heroes who protect.</span></h1>
+            <p class="lead text-body-secondary mb-4">From the streets of Gotham to the skies of Metropolis, discover five iconic superheroes and the stories behind their strength.</p>
+            <a href="#heroes" class="btn btn-primary btn-lg rounded-pill px-4 fw-semibold">Explore the heroes &darr;</a>
+          </div>
+          <div class="col-lg-4">
+            <div class="border-top border-4 border-primary rounded-4 p-4 bg-light shadow-sm">
+              <p class="text-primary text-uppercase small fw-bold mb-3">Inside the archive</p>
+              <p class="display-2 fw-bold mb-0">05<span class="text-primary">.</span></p>
+              <p class="fs-5 mb-4">Iconic superheroes</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill text-bg-primary">Courage</span>
+                <span class="badge rounded-pill text-bg-danger">Justice</span>
+                <span class="badge rounded-pill text-bg-warning">Hope</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
     <!-- The container centers the content; py-4 adds vertical padding. -->
-    <main class="container py-4">
-      <h1 class="mb-4 text-primary fw-bold">Five Superheroes</h1>
+    <main id="heroes" class="container py-5">
+      <h2 class="mb-4 text-primary fw-bold">Meet the Five Superheroes</h2>
       <!-- A row groups the columns; g-3 adds space between them. -->
       <div class="row g-3">
         <!-- Each article spans 12 columns on mobile, 6 on tablets, and 4 on desktops. -->
