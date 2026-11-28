@@ -5,30 +5,61 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Meet five superheroes and learn about their powers and stories.">
     <title>Five Superheroes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   </head>
-  <body>
-    <main>
-      <h1>Five Superheroes</h1>
-      <article>
-        <h2>Superman</h2>
-        <p>Clark Kent is a hero from the planet Krypton who protects Earth. With super strength, flight, and heat vision, Superman fights for truth and justice while inspiring hope.</p>
-      </article>
-      <article>
-        <h2>Batman</h2>
-        <p>Bruce Wayne protects Gotham City as Batman. He uses detective skills, martial arts, and advanced technology to fight crime, relying on determination and preparation rather than superpowers.</p>
-      </article>
-      <article>
-        <h2>Wonder Woman</h2>
-        <p>Diana is an Amazon warrior from Themyscira who champions peace and justice. Her incredible strength, defensive bracelets, and Lasso of Truth help her protect others with courage and compassion.</p>
-      </article>
-      <article>
-        <h2>Spider-Man</h2>
-        <p>Peter Parker gained spider-like abilities after a radioactive spider bite. He swings through New York City using web-shooters, climbs walls, and senses danger while balancing everyday life with the responsibility of being a hero.</p>
-      </article>
-      <article>
-        <h2>Iron Man</h2>
-        <p>Tony Stark is a brilliant inventor who becomes Iron Man using a high-tech suit of armor. Equipped with flight systems and powerful tools, he uses his engineering skills to defend the world.</p>
-      </article>
+  <body class="bg-light text-dark min-vh-100">
+    <!-- The container centers the content; py-4 adds vertical padding. -->
+    <main class="container py-4">
+      <h1 class="mb-4 text-primary fw-bold">Five Superheroes</h1>
+      <!-- A row groups the columns; g-3 adds space between them. -->
+      <div class="row g-3">
+        <!-- Each article spans 12 columns on mobile, 6 on tablets, and 4 on desktops. -->
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="h-100 p-3 rounded bg-primary-subtle border-top border-4 border-primary">
+            <div class="ratio ratio-4x3 mb-3">
+              <img src="images/superman.jpg" alt="Superman" class="w-100 h-100 object-fit-cover rounded" loading="lazy" width="800" height="600">
+            </div>
+            <h2 class="text-primary-emphasis">Superman</h2>
+            <p class="mb-0 lh-lg">Clark Kent is a hero from the planet Krypton who protects Earth. With super strength, flight, and heat vision, Superman fights for truth and justice while inspiring hope.</p>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="h-100 p-3 rounded bg-secondary-subtle border-top border-4 border-secondary">
+            <div class="ratio ratio-4x3 mb-3">
+              <img src="images/batman.jpg" alt="Batman" class="w-100 h-100 object-fit-cover rounded" loading="lazy" width="800" height="600">
+            </div>
+            <h2 class="text-secondary-emphasis">Batman</h2>
+            <p class="mb-0 lh-lg">Bruce Wayne protects Gotham City as Batman. He uses detective skills, martial arts, and advanced technology to fight crime, relying on determination and preparation rather than superpowers.</p>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="h-100 p-3 rounded bg-warning-subtle border-top border-4 border-warning">
+            <div class="ratio ratio-4x3 mb-3">
+              <img src="images/wonder-woman.jpg" alt="Wonder Woman" class="w-100 h-100 object-fit-cover rounded" loading="lazy" width="800" height="600">
+            </div>
+            <h2 class="text-warning-emphasis">Wonder Woman</h2>
+            <p class="mb-0 lh-lg">Diana is an Amazon warrior from Themyscira who champions peace and justice. Her incredible strength, defensive bracelets, and Lasso of Truth help her protect others with courage and compassion.</p>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="h-100 p-3 rounded bg-danger-subtle border-top border-4 border-danger">
+            <div class="ratio ratio-4x3 mb-3">
+              <img src="images/spider-man.jpg" alt="Spider-Man" class="w-100 h-100 object-fit-cover rounded" loading="lazy" width="800" height="600">
+            </div>
+            <h2 class="text-danger-emphasis">Spider-Man</h2>
+            <p class="mb-0 lh-lg">Peter Parker gained spider-like abilities after a radioactive spider bite. He swings through New York City using web-shooters, climbs walls, and senses danger while balancing everyday life with the responsibility of being a hero.</p>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="h-100 p-3 rounded bg-success-subtle border-top border-4 border-success">
+            <div class="ratio ratio-4x3 mb-3">
+              <img src="images/iron-man.jpg" alt="Iron Man" class="w-100 h-100 object-fit-cover rounded" loading="lazy" width="800" height="600">
+            </div>
+            <h2 class="text-success-emphasis">Iron Man</h2>
+            <p class="mb-0 lh-lg">Tony Stark is a brilliant inventor who becomes Iron Man using a high-tech suit of armor. Equipped with flight systems and powerful tools, he uses his engineering skills to defend the world.</p>
+          </div>
+        </article>
+      </div>
     </main>
   </body>
 </html>
